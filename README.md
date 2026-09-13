@@ -1,13 +1,10 @@
-![Image](https://imgur.com/WXmQ55Y.png)
-![Image](https://imgur.com/dcssgLl.png)
+![Image](https://imgur.com/WwLcZGU.png)
 
-${\color{#9c0613}\textsf{ Hai im mai !!}}$ 
 
- ${\color{#437f99}\textsf{ I loooooooooove sth :3c !! }}$ 
+![Image](https://imgur.com/oXZmKl2.png)
 
- ${\color{#961e1e}\textsf{ My pronouns are she/her !! }}$ 
+<div align="center">
 
- ${\color{#31a8bd}\textsf{ You can found out more about me with my sites down below!}}$ 
+ [Strawpage!](https://maispudddinssss.straw.page) . [Ata](https://azurepuddings.atabook.org/) .  [guns.lol!](https://guns.lol/azurepudding)
 
-wip....🥺🥺🤞
-![Image](https://imgur.com/dbnRJuo.png)
+ 
