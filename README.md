@@ -1,7 +1,7 @@
 
 <div align=“center”>
 
-->![Image](https://imgur.com/O7kYDuD.png)<-
+        ![Image](https://imgur.com/O7kYDuD.png)
 
 <div align="center">
 
