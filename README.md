@@ -4,6 +4,6 @@
 
 <div align="center">
 
- [NEW Strawpage!](https://memememememme.straw.page) . [Ata](https://azurepuddings.atabook.org/) .  [guns.lol!](https://guns.lol/azurepudding)
+ [NEW Strawpage!](https://mailovesedd.straw.page) . [Ata](https://azurepuddings.atabook.org/) .  [guns.lol!](https://guns.lol/azurepudding)
 
  
