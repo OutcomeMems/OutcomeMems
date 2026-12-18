@@ -1,10 +1,10 @@
-![Image](https://imgur.com/WwLcZGU.png)
 
 
-![Image](https://imgur.com/oXZmKl2.png)
+
+![Image](https://imgur.com/O7kYDuD.png)
 
 <div align="center">
 
- [Strawpage!](https://maispudddinssss.straw.page) . [Ata](https://azurepuddings.atabook.org/) .  [guns.lol!](https://guns.lol/azurepudding)
+ [NEW Strawpage!](https://memememememme.straw.page) . [Ata](https://azurepuddings.atabook.org/) .  [guns.lol!](https://guns.lol/azurepudding)
 
  
